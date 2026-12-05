@@ -1,0 +1,17 @@
+# 编译产物
+/rastertoestudio
+/tools/prncheck
+/tools/mkraster
+*.o
+*.dSYM/
+
+# 打包产物
+*.pkg
+app/build/
+
+# 抓包样本（体积大且含设备数据）
+eSTUDIO*-captures/
+
+# macOS
+.DS_Store
+._*

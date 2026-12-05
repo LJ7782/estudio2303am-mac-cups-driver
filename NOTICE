@@ -1,0 +1,22 @@
+本仓库是开源项目 Tuteng-1/e-studio2323am-cups-driver 的衍生作品（derivative work）。
+
+上游项目
+  仓库：https://github.com/Tuteng-1/e-studio2323am-cups-driver
+  许可：GPL-2.0-or-later
+  内容：e-STUDIO 2323AM / 2823AM 的 PJL + JBIG-1 打印协议逆向结论与 CUPS filter 实现
+
+本仓库相对上游的改动
+  1. 型号移植：PPD、脚本、文档改为 e-STUDIO 2803AM / 2303AM；
+  2. 新增 Duplex 支持：PPD 增加 Duplex 选项，filter 输出 DUPLEX=ON + BINDING=LONGEDGE|SHORTEDGE；
+  3. 修复上游 tools/mkraster.c 缺少 cupsBitsPerColor 导致 macOS CUPS 读不出 raster 的问题；
+  4. 新增 estudioctl.sh 管理 CLI（含 get-options / set-options 白名单校验）、
+     「eSTUDIO 打印机管理.app」图形界面、macOS .pkg 打包脚本；
+  5. 补上真机验证记录与验证工具（prncheck / mkraster / replay）。
+
+许可
+  本仓库整体按 GNU General Public License v2.0 或更新版本分发，见 LICENSE。
+  third_party/jbigkit 为 Markus Kuhn 的 jbigkit 2.1（GPL-2+），随附 COPYING。
+
+商标
+  TOSHIBA、e-STUDIO 为其各自权利人的商标。本项目为互操作性目的的独立实现，
+  与 TOSHIBA TEC 无隶属、授权或背书关系，不包含任何东芝的二进制或源代码。
