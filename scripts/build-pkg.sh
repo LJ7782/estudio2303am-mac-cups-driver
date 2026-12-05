@@ -37,8 +37,8 @@ chmod 755 "$TMP/scripts/postinstall"
 pkgbuild \
     --root "$TMP/payload" \
     --scripts "$TMP/scripts" \
-    --identifier com.workbuddy.estudio2303am.driver \
-    --version 1.0 \
+    --identifier io.github.lj7782.estudio2303am.driver \
+    --version 1.0.0 \
     --ownership recommended \
     --install-location / \
     "$OUT"
