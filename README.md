@@ -52,7 +52,7 @@ PDF / 图片 → cupsfilter → CUPS raster → rastertoestudio → PJL + JBIG-1
 | `scripts/install.sh` | 安装脚本封装 |
 | `scripts/build-pkg.sh` | 生成 `.pkg` 安装包 |
 | `scripts/pkg-postinstall.sh` | 安装包的安装后脚本（建队列、设默认） |
-| `TOSHIBA-eSTUDIO2303AM-mac-driver.pkg` | 可直接双击安装的 macOS 安装包（在 [Releases](../../releases/latest) 下载，不进 Git 仓） |
+| `TOSHIBA-eSTUDIO2303AM-mac-driver.pkg` | 可直接双击安装的 macOS 安装包（在 [Releases](https://github.com/LJ7782/estudio2303am-mac-driver/releases/latest) 下载，不进 Git 仓） |
 | `scripts/build-app.sh` | 打包「eSTUDIO 打印机管理.app」 |
 | `app/main.applescript` | 图形界面源码（只调用 `estudioctl.sh`） |
 | `docs/protocol-notes.md` | 协议笔记（含验证状态说明） |
@@ -83,7 +83,7 @@ make test-replay      # 抓包位图重放，逐字节比对
 
 ### 方式一：安装包（推荐，已真机验证的 2303AM）
 
-从 [Releases](../../releases/latest) 下载 `TOSHIBA-eSTUDIO2303AM-mac-driver.pkg`，双击，按提示输入管理员密码即可。它会：
+从 [Releases](https://github.com/LJ7782/estudio2303am-mac-driver/releases/latest) 下载 `TOSHIBA-eSTUDIO2303AM-mac-driver.pkg`，双击，按提示输入管理员密码即可。它会：
 
 1. 把 filter 装到 `/usr/libexec/cups/filter/rastertoestudio`（root:wheel, 755）
 2. 把 PPD 装到 `/Library/Printers/PPDs/Contents/Resources/eSTUDIO2303AM.ppd`
